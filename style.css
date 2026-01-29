@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Arial';
+    background-color:white;
+    padding: 20px;
+}
+
+.container{
+    max-width: 1000px;
+    margin: 0 Auto;
+    background-color: white;
+    display: flex;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    min-height: 100vh;
+}
+
+.left{
+    width: 35%;
+    background: rgb(14, 0, 99);
+    color: white;
+    padding: 40px 30px;
+}
+
+.left img{
+    width: 180px;
+    height: auto;
+    
+    display: block;
+    margin: 0 auto 30px;
+    border: 5px solid white;
+}
+
+.left .section{
+    margin-bottom: 35px;
+}
+
+.left h2{
+    font-size: 20px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+    padding-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.left h3{
+    font-size: 14px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: yellow;
+}
+
+.left p{
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.education-item{
+    margin-bottom: 20px;
+}
+
+.skill-category{
+    margin-bottom: 20px;
+}
+
+.skill-category h3 {
+    margin-top: 10px;
+}
+
+.right{
+    width: 60%;
+    padding: 40px 50px;
+    background-color: white;
+}
+
+.header{
+    margin-bottom: 40px;
+    border-bottom: 3px solid blue;
+    padding-bottom: 2opx;
+}
+
+.header h1 {
+    font-size: 42px;
+    color: black;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.header .title {
+    font-size: 18px;
+    color: blue;
+    font-weight: 600;
+}
+
+.right .section {
+    margin-bottom: 35px;
+}
+
+.right h2 {
+    font-size: 24px;
+    color: blue;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+}
+
+.right h3 {
+    font-size: 18px;
+    color: black;
+    margin-bottom: 10px;
+}
+
+.right p {
+    font-size: 15px;
+    line-height: 1.8;
+    color:black
+}
+
+.right ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.right li {
+    font-size: 15px;
+    line-height: 1.8;
+    color: black;
+    margin-bottom: 8px;
+}
+
+.cert-item {
+    margin-bottom: 20px;
+}
+
