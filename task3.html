@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3 - Map Marker Integration</title>
+    <link rel="stylesheet" href="task3.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Task 3: Map Marker Integration</h1>
+        <p class="description">Click the button to load Map with your current location at street level (Zoom 18):</p>
+        
+        <button class="load-map-btn" onclick="loadMap()">
+            Load Map with My Location
+        </button>
+        
+        <div id="status"></div>
+        <div id="map"></div>
+    </div>
+
+    <script src="task3.js"></script>
+</body>
+</html>
